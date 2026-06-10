@@ -1,0 +1,17 @@
+# CC-PRE 实验依赖
+
+# 深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 密码学库 (使用 py_ecc 替代 charm-crypto)
+py_ecc>=6.0.0
+
+# 数值计算
+numpy>=1.24.0
+scipy>=1.10.0
+
+# 工具库
+tqdm>=4.65.0
+matplotlib>=3.7.0
+pyyaml>=6.0
