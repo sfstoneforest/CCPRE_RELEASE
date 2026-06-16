@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "timestamp": "20260530_223036",
+    "curve": "BN128 (py_ecc) for PRE, 1024-bit safe-prime for ZKP",
+    "cpu": "Intel Xeon Gold 6230",
+    "python": "3.10"
+  },
+  "pre": {
+    "encrypt_ms": 703.8,
+    "encrypt_std": 205.3,
+    "reencrypt_ms": 14.1,
+    "reencrypt_std": 4.8,
+    "decrypt_ms": 680.1,
+    "decrypt_std": 212.6
+  },
+  "zkp": {
+    "n_bits": 10,
+    "bound_sq": 1000,
+    "prove_ms": 247.6,
+    "prove_std": 14.8,
+    "verify_ms": 237.5,
+    "verify_std": 16.5
+  },
+  "summary": {
+    "total_client_ms": 951.4,
+    "total_proxy_ms": 251.6
+  }
+}

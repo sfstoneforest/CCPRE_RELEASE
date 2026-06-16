@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "timestamp": "20260612_115825",
+    "dataset": "CIFAR10",
+    "device": "cuda",
+    "num_rounds": 10,
+    "seed": 42
+  },
+  "attacks": {
+    "gradient_scale_moderate": {
+      "attack_type": "gradient_scale_moderate",
+      "num_rounds": 10,
+      "seed": 42,
+      "summary": {
+        "num_rounds": 10,
+        "final_test_accuracy": 0.7377,
+        "final_test_loss": 0.8563132314682007,
+        "best_test_accuracy": 0.7377,
+        "best_round": 10,
+        "total_training_time": 1226.2947084903717
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "test_accuracy": 0.1,
+          "test_loss": 2.311986717224121,
+          "train_loss": 1.3743733265485762
+        },
+        {
+          "round": 2,
+          "test_accuracy": 0.3759,
+          "test_loss": 1.7386932693481445,
+          "train_loss": 1.248150729168415
+        },
+        {
+          "round": 3,
+          "test_accuracy": 0.5261,
+          "test_loss": 1.4004229625701905,
+          "train_loss": 1.032256045710087
+        },
+        {
+          "round": 4,
+          "test_accuracy": 0.5684,
+          "test_loss": 1.2149768148422242,
+          "train_loss": 0.8957072537629605
+        },
+        {
+          "round": 5,
+          "test_accuracy": 0.6292,
+          "test_loss": 1.117219624900818,
+          "train_loss": 0.807643450165987
+        },
+        {
+          "round": 6,
+          "test_accuracy": 0.6523,
+          "test_loss": 1.0225460605621337,
+          "train_loss": 0.7398107438758612
+        },
+        {
+          "round": 7,
+          "test_accuracy": 0.6837,
+          "test_loss": 0.9771331730842591,
+          "train_loss": 0.6917135186456442
+        },
+        {
+          "round": 8,
+          "test_accuracy": 0.7088,
+          "test_loss": 0.9120224814414978,
+          "train_loss": 0.651982275584221
+        },
+        {
+          "round": 9,
+          "test_accuracy": 0.7215,
+          "test_loss": 0.8673755478858948,
+          "train_loss": 0.6218041109679938
+        },
+        {
+          "round": 10,
+          "test_accuracy": 0.7377,
+          "test_loss": 0.8563132314682007,
+          "train_loss": 0.5953424017509222
+        }
+      ],
+      "total_time": 1226.2999358177185,
+      "malicious_ids": [
+        0,
+        4
+      ]
+    }
+  }
+}
